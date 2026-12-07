@@ -17,4 +17,13 @@
 .lead-dialog input,.lead-dialog textarea{display:block;width:100%;border:1px solid #c8c2b7;border-radius:0;background:#fff;color:#292820;font:inherit;font-weight:400;padding:12px 14px;min-height:48px}
 .lead-dialog textarea{resize:vertical}.lead-dialog input:focus,.lead-dialog textarea:focus{outline:2px solid #aa5137;outline-offset:1px}
 .form-status{font-size:13px;color:#68675f;margin:0}.form-submit[disabled]{background:#bcb5aa;color:#38372e;cursor:not-allowed;transform:none}.dialog-phone{display:inline-block;margin-top:18px;color:#873e2d;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:650px){.lead-dialog{padding:26px 20px}.compare-divider span{width:42px;height:42px}}
+@media(max-width:650px){.lead-dialog{padding:22px 20px}.compare-divider span{width:42px;height:42px}}
+.lead-dialog{width:min(100% - 24px,650px);max-height:calc(100dvh - 24px);padding:25px 30px}
+.lead-dialog h2{font-size:clamp(34px,5vw,44px);line-height:1.08;margin:12px 0}
+.dialog-intro{font-size:14px;line-height:1.4;margin:0}
+.lead-dialog form{gap:10px;margin-top:16px}
+.lead-dialog label{gap:4px}
+.lead-dialog input,.lead-dialog textarea{min-height:42px;padding:9px 12px}
+.lead-dialog textarea{height:72px;min-height:72px}
+.dialog-phone{margin-top:16px}
+@media(max-width:650px){.lead-dialog{padding:22px 20px}.lead-dialog h2{font-size:36px}}
