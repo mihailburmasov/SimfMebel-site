@@ -27,3 +27,9 @@
 .lead-dialog textarea{height:72px;min-height:72px}
 .dialog-phone{margin-top:16px}
 @media(max-width:650px){.lead-dialog{padding:22px 20px}.lead-dialog h2{font-size:36px}}
+.price-starts{display:grid;gap:0;margin:26px 0 12px;border-top:1px solid #c8c0b3}
+.price-starts>div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #c8c0b3}
+.price-starts span{font-size:16px}
+.price-starts strong{white-space:nowrap;color:#973f2b;font:400 25px/1.2 'PT Serif',Georgia,serif}
+.price-grid>div>p.price-disclaimer{font-size:13px;line-height:1.4;margin:8px 0 24px;color:#68645c}
+@media(max-width:650px){.price-starts>div{align-items:center}.price-starts span{font-size:15px}.price-starts strong{font-size:22px}}
